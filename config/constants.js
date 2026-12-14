@@ -24,6 +24,16 @@ const VALIDATION_CONFIG = {
     }
 };
 
+const WALLET_CONFIG = {
+    MIN_AMOUNT: 0.01,
+    MAX_AMOUNT: 999999.99,
+    TRANSACTION_TYPES: {
+        DEPOSIT: 'deposit',
+        DEDUCT: 'deduct'
+    },
+    AMOUNT_PATTERN: /^\d+(\.\d{1,2})?$/
+};
+
 const HTTP_MESSAGES = {
     UNAUTHORIZED: 'Invalid credentials',
     TOKEN_INVALID: 'Invalid token',
@@ -33,9 +43,17 @@ const HTTP_MESSAGES = {
     CONFLICT: 'Conflict: Resource already exists or is unavailable',
 };
 
+const PAGINATION_CONFIG = {
+    DEFAULT_LIMIT: 10,
+    DEFAULT_OFFSET: 0,
+    MAX_LIMIT: 50
+};
+
 module.exports = {
     JWT_SECRET,
     RESERVATION_CONFIG,
     VALIDATION_CONFIG,
-    HTTP_MESSAGES
+    WALLET_CONFIG,
+    HTTP_MESSAGES,
+    PAGINATION_CONFIG
 };
